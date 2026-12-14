@@ -15,7 +15,7 @@
 <p align="center">
   <b>Senior Frontend / Full-Stack Engineer</b> building high-performance, polished user interfaces and architecting mission-critical logic, concurrency-safe engines, and scalable B2B SaaS applications.<br>
   Bridging <b>4 years of operational cash flow and accounting domain expertise</b> (B.Com in Accounting & Finance) with deep engineering across <b>React 19, TypeScript, Next.js, Node.js, and PostgreSQL</b>.<br>
-  Active core contributor across top-tier open-source platforms (<b>Twenty CRM, Better-Auth, Snitch, Umami, Cap, Chatwoot, Infisical, Inbox Zero, Codex AutoRunner, Plane, Instatic</b>), with <b>33+ merged production-grade pull requests</b> solving passive TLS C2 security & process firewalling, modern OAuth & identity revalidation, LLM context drift & prompt alternation, web analytics & telemetry, audio playback & video streaming synchronization, UI state management, and real-time integration workflows.
+  Active core contributor across top-tier open-source platforms (<b>Twenty CRM, Better-Auth, Snitch, Umami, Cap, Chatwoot, Infisical, Inbox Zero, ElizaOS, Codex AutoRunner, Plane, Instatic</b>), with <b>38+ merged production-grade pull requests</b> solving passive TLS C2 security & process firewalling, modern OAuth & identity revalidation, LLM context drift & prompt alternation, web analytics & telemetry, audio playback & video streaming synchronization, UI state management, and real-time integration workflows.
 </p>
 
 </div>
@@ -245,6 +245,8 @@ High-impact production-grade pull requests reviewed, approved, and merged upstre
 - **Discovery Headers Same-Origin Preservation**: Preserved `discoveryHeaders` during discovery revalidation and sent them exclusively to same-origin JWKS endpoints ([PR #12179](https://github.com/better-auth/better-auth/pull/12179) — **MERGED**).
 
 ### 🎥 **[Cap](https://github.com/CapSoftware/Cap)** *(High-Performance Screen Recorder, 7.5k ⭐)*
+- **Windows Keyboard Polling Fallback**: Kept keyboard polling active during screen recording and editor playback when cursor shape telemetry is absent ([PR #4582](https://github.com/CapSoftware/Cap/pull/4582) — **MERGED**).
+- **Audio Resampler Non-48kHz Output Sizing**: Sized the playback audio resampler output buffer accurately for non-48 kHz audio devices to prevent clipping/underruns ([PR #4459](https://github.com/CapSoftware/Cap/pull/4459) — **MERGED**).
 - **Developer API Pagination Bounds**: Hardened API query validation against fractional/oversized parameters and negative offsets ([PR #3576](https://github.com/CapSoftware/Cap/pull/3576) — **MERGED**).
 - **Playback Store Late Duration Updates**: Notified subscribers when late `fallbackDuration` updates the playback store ([PR #2988](https://github.com/CapSoftware/Cap/pull/2988) — **MERGED**).
 - **Toolbar Reactions Auth Guard**: Integrated sign-in prompt overlay when unauthenticated viewers react with emojis ([PR #2977](https://github.com/CapSoftware/Cap/pull/2977) — **MERGED** by founder Richie McIlroy).
@@ -262,9 +264,16 @@ High-impact production-grade pull requests reviewed, approved, and merged upstre
 - **Outlook Mailbox Infinite Pagination Loop Termination**: Terminated non-advancing pagination loops during Microsoft Graph delta synchronization to eliminate infinite worker loops ([PR #4411](https://github.com/elie222/inbox-zero/pull/4411) — **MERGED**).
 - **Inline Email Preview Engine**: Demanded active mail engine before expanding inline email previews in chat assistant ([PR #4395](https://github.com/elie222/inbox-zero/pull/4395) — **MERGED** by founder `@elie222`).
 
+### 🤖 **[ElizaOS](https://github.com/elizaOS/eliza)** *(AI Agent Operating System, 17k+ ⭐)*
+- **GitHub PR & Issue Action Parameter Unwrapping**: Resolved `subaction` discriminators and unwrapped nested parameters in GitHub PR/issue plugin actions ([PR #39783](https://github.com/elizaOS/eliza/pull/39783) — **MERGED**).
+
 ### 🌐 **[Instatic](https://github.com/CoreBunch/Instatic)** *(Open-Source Web Builder & Static Site Generator)*
+- **CMS Page Version Restoration**: Restored persisted page content accurately when rolling back to a prior page version ([PR #695](https://github.com/CoreBunch/Instatic/pull/695) — **MERGED**).
 - **Anti-Bot Form Challenge & Min-Submit Refresh**: Auto-refreshed stale cryptographic challenges and enforced `minSubmitSeconds` on form submit to prevent false-positive spam blocks ([PR #694](https://github.com/CoreBunch/Instatic/pull/694) — **MERGED**).
 - **URL Property Protocol Expansion**: Permitted `tel:` and `sms:` URI schemes in the visual editor URL property control for mobile contact actions ([PR #691](https://github.com/CoreBunch/Instatic/pull/691) — **MERGED**).
+
+### 📊 **[Classifast](https://github.com/DmitryMatv/classifast)** *(Document Classification Platform)*
+- **Client-Side CSV & JSON Export**: Added browser-side CSV and JSON export support for classification results ([PR #27](https://github.com/DmitryMatv/classifast/pull/27) — **MERGED**).
 
 ### 🤖 **[Codex AutoRunner](https://github.com/Git-on-my-level/codex-autorunner)** *(Multi-Agent Autonomous Execution Engine)*
 - **Hosted Mode Launch Capability Previews**: Issued and injected scoped launch capability URLs (`/preview/p/<token>/`) for managed dev servers to eliminate 401s on unauthenticated public previews and HMR assets ([PR #2116](https://github.com/Git-on-my-level/codex-autorunner/pull/2116) — **MERGED**).
