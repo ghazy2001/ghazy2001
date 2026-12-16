@@ -15,7 +15,7 @@
 <p align="center">
   <b>Senior Frontend / Full-Stack Engineer</b> building high-performance, polished user interfaces and architecting mission-critical logic, concurrency-safe engines, and scalable B2B SaaS applications.<br>
   Bridging <b>4 years of operational cash flow and accounting domain expertise</b> (B.Com in Accounting & Finance) with deep engineering across <b>React 19, TypeScript, Next.js, Node.js, and PostgreSQL</b>.<br>
-  Active core contributor across top-tier open-source platforms (<b>Twenty CRM, Better-Auth, Snitch, Umami, Cap, Chatwoot, Infisical, Inbox Zero, ElizaOS, Codex AutoRunner, Plane, Instatic</b>), with <b>38+ merged production-grade pull requests</b> solving passive TLS C2 security & process firewalling, modern OAuth & identity revalidation, LLM context drift & prompt alternation, web analytics & telemetry, audio playback & video streaming synchronization, UI state management, and real-time integration workflows.
+  Active core contributor across top-tier open-source platforms (<b>Strapi, Twenty CRM, Better-Auth, Snitch, Umami, Cap, Chatwoot, Infisical, Inbox Zero, ElizaOS, Spawn, Charter, Codex AutoRunner, Plane, Instatic</b>), with <b>42+ merged production-grade pull requests</b> solving passive TLS C2 security & process firewalling, SSH/SSRF host hardening, modern OAuth & identity revalidation, LLM context drift & prompt alternation, autonomous agent runtime contracts, web analytics & telemetry, audio playback & video streaming synchronization, UI state management, and real-time integration workflows.
 </p>
 
 </div>
@@ -218,6 +218,9 @@
 
 High-impact production-grade pull requests reviewed, approved, and merged upstream across venture-backed and widely adopted open-source ecosystems:
 
+### 🧩 **[Strapi](https://github.com/strapi/strapi)** *(Open-Source Headless CMS, 65k+ ⭐)*
+- **Content Manager Base Route Redirect on Repeated Navigation**: Re-triggered the base route redirect whenever navigating back to the Content Manager root so repeated navigation reliably resolves the default collection view ([PR #28353](https://github.com/strapi/strapi/pull/28353) — **MERGED**).
+
 ### 💼 **[Twenty CRM](https://github.com/twentyhq/twenty)** *(Enterprise Open-Source CRM, 25k+ ⭐)*
 - **AI Chat Reasoning Signature Drift Prevention**: Omitted historical reasoning parts across browsing contexts to prevent Gemini thinking signature drift and context corruption in multi-turn AI interactions ([PR #30183](https://github.com/twentyhq/twenty/pull/30183) — **MERGED**).
 - **Timeline Activity Field Diff Tooltip & Truncation**: Prevented timeline diff value hard-truncation on long field changes and enabled full-text tooltip previews across activity feeds ([PR #29198](https://github.com/twentyhq/twenty/pull/29198) — **MERGED** by founder Charles Bochet).
@@ -267,9 +270,16 @@ High-impact production-grade pull requests reviewed, approved, and merged upstre
 ### 🤖 **[ElizaOS](https://github.com/elizaOS/eliza)** *(AI Agent Operating System, 17k+ ⭐)*
 - **GitHub PR & Issue Action Parameter Unwrapping**: Resolved `subaction` discriminators and unwrapped nested parameters in GitHub PR/issue plugin actions ([PR #39783](https://github.com/elizaOS/eliza/pull/39783) — **MERGED**).
 
+### ⚡ **[Spawn](https://github.com/Spawn-Backrooms/spawn)** *(Autonomous Multi-Agent Runtime & Protocol)*
+- **Safe Positive Run-Epoch Selector Parsing**: Widened `privateAgentConversationSelector` in `backroom-runtime` to accept every safe positive integer `run_epoch` up to `Number.MAX_SAFE_INTEGER` while refusing malformed, non-string, and unsafe values with typed contract errors ([PR #3024](https://github.com/Spawn-Backrooms/spawn/pull/3024) — **MERGED**).
+
+### 🖥️ **[Charter](https://github.com/drew-dot-com/charter)** *(Autonomous Agent Compute & Hosting Protocol)*
+- **SSH Host SSRF & Non-Public Target Hardening**: Hardened `sshAccess` host validation to refuse loopback, private/CGNAT IP ranges, `.internal` metadata hosts, `home.arpa`, and malformed hostnames before invoking `ssh` or SOCKS `ProxyCommand` ([PR #798](https://github.com/drew-dot-com/charter/pull/798) — **MERGED**).
+
 ### 🌐 **[Instatic](https://github.com/CoreBunch/Instatic)** *(Open-Source Web Builder & Static Site Generator)*
 - **CMS Page Version Restoration**: Restored persisted page content accurately when rolling back to a prior page version ([PR #695](https://github.com/CoreBunch/Instatic/pull/695) — **MERGED**).
 - **Anti-Bot Form Challenge & Min-Submit Refresh**: Auto-refreshed stale cryptographic challenges and enforced `minSubmitSeconds` on form submit to prevent false-positive spam blocks ([PR #694](https://github.com/CoreBunch/Instatic/pull/694) — **MERGED**).
+- **Media Asset URL Preservation on Replace**: Preserved an existing media asset's URL when its underlying file is replaced ([PR #692](https://github.com/CoreBunch/Instatic/pull/692) — **MERGED**).
 - **URL Property Protocol Expansion**: Permitted `tel:` and `sms:` URI schemes in the visual editor URL property control for mobile contact actions ([PR #691](https://github.com/CoreBunch/Instatic/pull/691) — **MERGED**).
 
 ### 📊 **[Classifast](https://github.com/DmitryMatv/classifast)** *(Document Classification Platform)*
