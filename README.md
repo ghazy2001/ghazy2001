@@ -289,6 +289,7 @@ High-impact production-grade pull requests reviewed, approved, and merged upstre
 - **Hosted Mode Launch Capability Previews**: Issued and injected scoped launch capability URLs (`/preview/p/<token>/`) for managed dev servers to eliminate 401s on unauthenticated public previews and HMR assets ([PR #2116](https://github.com/Git-on-my-level/codex-autorunner/pull/2116) — **MERGED**).
 
 ### 📋 **[Plane](https://github.com/makeplane/plane)** *(Open-Source Project Tracking, 35k ⭐)*
+- **Relation List Visibility Contract Tests**: Added contract tests verifying project-boundary and guest visibility enforcement on work item relation lists (carried from `#10155`, refs `#10113` — [PR #10513](https://github.com/makeplane/plane/pull/10513) — **MERGED**).
 - **Profile Settings Validation**: Allowed saving profile settings with an empty last name ([PR #10147](https://github.com/makeplane/plane/pull/10147) — **MERGED**).
 
 <p align="center">
