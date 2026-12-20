@@ -15,7 +15,7 @@
 <p align="center">
   <b>Senior Frontend / Full-Stack Engineer</b> building high-performance, polished user interfaces and architecting mission-critical logic, concurrency-safe engines, and scalable B2B SaaS applications.<br>
   Bridging <b>4 years of operational cash flow and accounting domain expertise</b> (B.Com in Accounting & Finance) with deep engineering across <b>React 19, TypeScript, Next.js, Node.js, and PostgreSQL</b>.<br>
-  Active core contributor across top-tier open-source platforms (<b>Strapi, Twenty CRM, Better-Auth, Snitch, Umami, Cap, Chatwoot, Infisical, Inbox Zero, ElizaOS, Spawn, Charter, Hyperliquid Source, Codex AutoRunner, Plane, Instatic</b>), with <b>46+ merged production-grade pull requests</b> solving passive TLS C2 security & process firewalling, SSH/SSRF host hardening, modern OAuth & identity revalidation, LLM context drift & prompt alternation, autonomous agent runtime contracts, web analytics & telemetry, audio playback & video streaming synchronization, UI state management, and real-time integration workflows.
+  Active core contributor across top-tier open-source platforms (<b>Strapi, Twenty CRM, Better-Auth, Snitch, Umami, Cap, Chatwoot, Infisical, Inbox Zero, ElizaOS, Spawn, Charter, Hyperliquid Source, Codex AutoRunner, Plane, Instatic</b>), with <b>47+ merged production-grade pull requests</b> solving passive TLS C2 security & process firewalling, SSH/SSRF host hardening, modern OAuth & identity revalidation, LLM context drift & prompt alternation, autonomous agent runtime contracts, web analytics & telemetry, audio playback & video streaming synchronization, UI state management, and real-time integration workflows.
 </p>
 
 </div>
@@ -279,6 +279,7 @@ High-impact production-grade pull requests reviewed, approved, and merged upstre
 - **SSH Host SSRF & Non-Public Target Hardening**: Hardened `sshAccess` host validation to refuse loopback, private/CGNAT IP ranges, `.internal` metadata hosts, `home.arpa`, and malformed hostnames before invoking `ssh` or SOCKS `ProxyCommand` ([PR #798](https://github.com/drew-dot-com/charter/pull/798) — **MERGED**).
 
 ### 🔬 **[Hyperliquid Source](https://github.com/lalalune/hyperliquid-source)** *(Hyperliquid Node #115 Binary Reconstruction)*
+- **Decimal-Index Group Parser Strided Memoryview Guard**: Required `text.c_contiguous` alongside `itemsize == 1` in `parse_decimal_u64()` across `decimal_index_group_count_115.py` and `decimal_index_group_ratio_115.py` to reject non-contiguous strided `memoryview` buffers ([PR #13586](https://github.com/lalalune/hyperliquid-source/pull/13586) — **MERGED**).
 - **BijectiveHash2x64 Helper Bounds Hardening**: Rejected negative sizes, reversed body ranges, negative immediate offsets, and negative case counts across `file_offset`, `body_hash`, `_imm64`, and `generate_cases` in `bijective_hash2x64_115.py` with regression tests ([PR #13576](https://github.com/lalalune/hyperliquid-source/pull/13576) — **MERGED**).
 - **RocksDB WriteBatch Operation Pipeline Validation**: Refused `resolve=None` for non-`putentity` ops and enforced exact `bytes` `key`/`value` checks before `check_putentity_sizes()` in `writebatch_ops_115.py` to block `AttributeError`, `TypeError`, and spoofed `__len__` size errors ([PR #13565](https://github.com/lalalune/hyperliquid-source/pull/13565) — **MERGED**).
 
