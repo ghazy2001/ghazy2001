@@ -15,7 +15,7 @@
 <p align="center">
   <b>Senior Frontend / Full-Stack Engineer</b> building high-performance, polished user interfaces and architecting mission-critical logic, concurrency-safe engines, and scalable B2B SaaS applications.<br>
   Bridging <b>4 years of operational cash flow and accounting domain expertise</b> (B.Com in Accounting & Finance) with deep engineering across <b>React 19, TypeScript, Next.js, Node.js, and PostgreSQL</b>.<br>
-  Active core contributor across top-tier open-source platforms (<b>Strapi, Twenty CRM, Better-Auth, Snitch, Umami, Cap, Chatwoot, Infisical, Inbox Zero, ElizaOS, Spawn, Charter, Codex AutoRunner, Plane, Instatic</b>), with <b>42+ merged production-grade pull requests</b> solving passive TLS C2 security & process firewalling, SSH/SSRF host hardening, modern OAuth & identity revalidation, LLM context drift & prompt alternation, autonomous agent runtime contracts, web analytics & telemetry, audio playback & video streaming synchronization, UI state management, and real-time integration workflows.
+  Active core contributor across top-tier open-source platforms (<b>Strapi, Twenty CRM, Better-Auth, Snitch, Umami, Cap, Chatwoot, Infisical, Inbox Zero, ElizaOS, Spawn, Charter, Codex AutoRunner, Plane, Instatic</b>), with <b>44+ merged production-grade pull requests</b> solving passive TLS C2 security & process firewalling, SSH/SSRF host hardening, modern OAuth & identity revalidation, LLM context drift & prompt alternation, autonomous agent runtime contracts, web analytics & telemetry, audio playback & video streaming synchronization, UI state management, and real-time integration workflows.
 </p>
 
 </div>
@@ -271,6 +271,8 @@ High-impact production-grade pull requests reviewed, approved, and merged upstre
 - **GitHub PR & Issue Action Parameter Unwrapping**: Resolved `subaction` discriminators and unwrapped nested parameters in GitHub PR/issue plugin actions ([PR #39783](https://github.com/elizaOS/eliza/pull/39783) — **MERGED**).
 
 ### ⚡ **[Spawn](https://github.com/Spawn-Backrooms/spawn)** *(Autonomous Multi-Agent Runtime & Protocol)*
+- **RFC 6750 Scheme-First & Batch Step-Up MCP Auth Challenge Parsing**: Hardened `hasInsufficientScopeParam` in `spawn-backend` to parse RFC 6750/9110 `WWW-Authenticate` challenges token-by-token (skipping `token68` schemes, handling quoted values, batch arrays, and rejecting unsafe HTTP field-value characters) ([PR #4365](https://github.com/Spawn-Backrooms/spawn/pull/4365) — **MERGED**).
+- **Creator Pipeline Write-Admission Automation State Enforcement**: Enforced refusal of `waiting_browser` and any non-`ready` automation state carrying `next_attempt_at` across both write-admission layers (`creator-pipeline-records` and `creatorRunWrite` schema refinement) ([PR #3012](https://github.com/Spawn-Backrooms/spawn/pull/3012) — **MERGED**).
 - **Safe Positive Run-Epoch Selector Parsing**: Widened `privateAgentConversationSelector` in `backroom-runtime` to accept every safe positive integer `run_epoch` up to `Number.MAX_SAFE_INTEGER` while refusing malformed, non-string, and unsafe values with typed contract errors ([PR #3024](https://github.com/Spawn-Backrooms/spawn/pull/3024) — **MERGED**).
 
 ### 🖥️ **[Charter](https://github.com/drew-dot-com/charter)** *(Autonomous Agent Compute & Hosting Protocol)*
