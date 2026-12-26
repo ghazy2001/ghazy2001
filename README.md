@@ -15,7 +15,7 @@
 <p align="center">
   <b>Senior Frontend / Full-Stack Engineer</b> building high-performance, polished user interfaces and architecting mission-critical logic, concurrency-safe engines, and scalable B2B SaaS applications.<br>
   Bridging <b>4 years of operational cash flow and accounting domain expertise</b> (B.Com in Accounting & Finance) with deep engineering across <b>React 19, TypeScript, Next.js, Node.js, and PostgreSQL</b>.<br>
-  Active core contributor across top-tier open-source platforms (<b>Strapi, Twenty CRM, Better-Auth, Snitch/Wiretap, Umami, Cap, Chatwoot, Infisical, Inbox Zero, ElizaOS, Spawn, Charter, Hyperliquid Source, fly.ai, Codex AutoRunner, Plane, Instatic</b>), with <b>53+ merged production-grade pull requests across 18 upstream repositories</b> solving passive TLS C2 security & process firewalling, SSH/SSRF host hardening, modern OAuth & identity revalidation, LLM context drift & prompt alternation, autonomous agent runtime contracts, web analytics & telemetry, audio playback & video streaming synchronization, UI state management, and real-time integration workflows.
+  Active core contributor across top-tier open-source platforms (<b>Strapi, Twenty CRM, Better-Auth, Snitch/Wiretap, Umami, Cap, Chatwoot, Infisical, Inbox Zero, ElizaOS, Spawn, Charter, Hyperliquid Source, fly.ai, Codex AutoRunner, Plane, Instatic</b>), with <b>55+ merged production-grade pull requests across 18 upstream repositories</b> solving passive TLS C2 security & process firewalling, SSH/SSRF host hardening, modern OAuth & identity revalidation, LLM context drift & prompt alternation, autonomous agent runtime contracts, web analytics & telemetry, audio playback & video streaming synchronization, UI state management, and real-time integration workflows.
 </p>
 
 </div>
@@ -278,6 +278,8 @@ High-impact production-grade pull requests reviewed, approved, and merged upstre
 - **Safe Positive Run-Epoch Selector Parsing**: Widened `privateAgentConversationSelector` in `backroom-runtime` to accept every safe positive integer `run_epoch` up to `Number.MAX_SAFE_INTEGER` while refusing malformed, non-string, and unsafe values with typed contract errors ([PR #3024](https://github.com/Spawn-Backrooms/spawn/pull/3024) — **MERGED**).
 
 ### 🖥️ **[Charter](https://github.com/drew-dot-com/charter)** *(Autonomous Agent Compute & Hosting Protocol)*
+- **Judge Offer Slot Eligibility Filtering**: Counted judge home slots in `readOffers` only from payable home offers whose `tickPrice` is within `MAX_TICK_MICRO` ([PR #892](https://github.com/drew-dot-com/charter/pull/892) — **MERGED**).
+- **Gemini Cap Bounded Retry & Scoped Cursor Bypass**: Routed `gemini cap` failures in `handleMention` through bounded `MAX_ATTEMPTS` retries without premature skip/drop alerts and scoped the exhausted cursor bypass strictly to `gemini_cap` ([PR #800](https://github.com/drew-dot-com/charter/pull/800) — **MERGED**).
 - **SSH Host SSRF & Non-Public Target Hardening**: Hardened `sshAccess` host validation to refuse loopback, private/CGNAT IP ranges, `.internal` metadata hosts, `home.arpa`, and malformed hostnames before invoking `ssh` or SOCKS `ProxyCommand` ([PR #798](https://github.com/drew-dot-com/charter/pull/798) — **MERGED**).
 
 ### 🔬 **[fly.ai](https://github.com/alextitonis/fly.ai)** *(Open-Source Drosophila Connectome Simulation)*
