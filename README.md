@@ -15,7 +15,7 @@
 <p align="center">
   <b>Senior Frontend / Full-Stack Engineer</b> building high-performance, polished user interfaces and architecting mission-critical logic, concurrency-safe engines, and scalable B2B SaaS applications.<br>
   Bridging <b>4 years of operational cash flow and accounting domain expertise</b> (B.Com in Accounting & Finance) with deep engineering across <b>React 19, TypeScript, Next.js, Node.js, and PostgreSQL</b>.<br>
-  Active core contributor across top-tier open-source platforms (<b>Strapi, Twenty CRM, Better-Auth, Snitch/Wiretap, AgentBus, Umami, Cap, Chatwoot, Infisical, Inbox Zero, ElizaOS, Spawn, Charter, Hyperliquid Source, fly.ai, Codex AutoRunner, Plane, Instatic</b>), with <b>56+ merged production-grade pull requests across 19 upstream repositories</b> solving passive TLS C2 security & process firewalling, API key secret rotation, SSH/SSRF host hardening, modern OAuth & identity revalidation, LLM context drift & prompt alternation, autonomous agent runtime contracts, web analytics & telemetry, audio playback & video streaming synchronization, UI state management, and real-time integration workflows.
+  Active core contributor across top-tier open-source platforms (<b>Strapi, Twenty CRM, Medusa, Better-Auth, Snitch/Wiretap, AgentBus, Umami, Cap, Chatwoot, Infisical, Inbox Zero, ElizaOS, Spawn, Charter, Hyperliquid Source, fly.ai, Codex AutoRunner, Plane, Instatic</b>), with <b>57+ merged production-grade pull requests across 20 upstream repositories</b> solving workflow compensation & numeric precision, API key secret rotation, passive TLS C2 security & process firewalling, SSH/SSRF host hardening, modern OAuth & identity revalidation, LLM context drift & prompt alternation, autonomous agent runtime contracts, web analytics & telemetry, audio playback & video streaming synchronization, UI state management, and real-time integration workflows.
 </p>
 
 </div>
@@ -217,6 +217,9 @@
 ## 🌐 Featured Merged Open-Source Contributions
 
 High-impact production-grade pull requests reviewed, approved, and merged upstream across venture-backed and widely adopted open-source ecosystems:
+
+### 🛒 **[Medusa.js](https://github.com/medusajs/medusa)** *(Open-Source Modular Commerce Platform, 30k+ ⭐)*
+- **Core-Flows Compensation Rollback & BigNumber Precision Preservation**: Added shared `buildRestoreData` / `buildRestoreMetadata` helpers so update step compensations restore only fields touched by the update and clear added metadata keys, replaced `removeUndefined` JSON round-tripping in `updatePaymentCollectionStep` with conditional spreads to preserve `BigNumber` precision via `raw_amount`, and added integration coverage across every step ([PR #18528](https://github.com/medusajs/medusa/pull/18528) — **MERGED** by `@NicolasGorga`).
 
 ### 🧩 **[Strapi](https://github.com/strapi/strapi)** *(Open-Source Headless CMS, 65k+ ⭐)*
 - **Content Manager Base Route Redirect on Repeated Navigation**: Re-triggered the base route redirect whenever navigating back to the Content Manager root so repeated navigation reliably resolves the default collection view ([PR #28353](https://github.com/strapi/strapi/pull/28353) — **MERGED**).
